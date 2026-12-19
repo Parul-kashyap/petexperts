@@ -15,6 +15,10 @@ dog walking, training and grooming.
 - About and FAQ sections.
 - Terms and Privacy Policy pages.
 - Navigation across multiple service pages.
+- Booking forms for pet care services.
+- Integrated EmailJS for email-based form submissions.
+- Automatically sends submitted booking details
+  to the website owner via email.
 
 ## Technologies Used
 - HTML5
