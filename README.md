@@ -1,28 +1,33 @@
 # petxpert.github.io
 
 
-# PetExperts
+# PetExperts – Pet Care Services Website
 
-## About
-PetExperts is a multi-page website designed to
-provide information about pet-related services.
+## Overview
+PetExperts is a multi-page pet care website designed
+to present various services for pet owners, including
+dog walking, training and grooming.
 
-## Services
-- Pet Grooming
-- Pet Training
-- Pet Walking
-- Service Booking
+## Features
+- Home page with service highlights.
+- Dedicated Dog Walking, Dog Training and Pet Grooming pages.
+- Booking interface for service requests.
+- About and FAQ sections.
+- Terms and Privacy Policy pages.
+- Navigation across multiple service pages.
 
 ## Technologies Used
 - HTML5
 - CSS3
 - JavaScript
 
-## Project Structure
-The project contains separate HTML, CSS and
-JavaScript files for different service pages.
+## Live Website
+https://parul-kashyap.github.io/petexperts/
+
+## Repository
+https://github.com/Parul-kashyap/petexperts
 
 ## How to Run
-1. Clone or download this repository.
+1. Clone or download the repository.
 2. Open the project folder.
-3. Open the main HTML file in a browser.
+3. Open index.html in a web browser.
